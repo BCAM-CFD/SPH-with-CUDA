@@ -220,7 +220,7 @@ __global__ void kernel_forces(real* __restrict__ x,
 		    if (ri_coll[1] < -half_L1)
 		      ri_coll[1] += L1;
 		  }
-		  real dist_center  = sqrt(ri_coll[0]*ri_coll[0] + ri_coll[1]*ri_coll[1]);
+		  real dist_center    = sqrt(ri_coll[0]*ri_coll[0] + ri_coll[1]*ri_coll[1]);
 		  real dist_i_surface = dist_center - coll_R;
 		  if (dist_i_surface < 0) { //-- i is inside the colloid --
 		    // To avoid weird behaviors (maybe a bounce back is better)

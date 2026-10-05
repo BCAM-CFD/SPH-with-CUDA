@@ -71,8 +71,8 @@ int class_system::initialize(int  Nxyz[3],
     y_top    = L[1];
   }
 
-    if (dim == 2)
-      cw = 63.0 / (478.0 * M_PI * rcut * rcut);
+  if (dim == 2)
+    cw = 63.0 / (478.0 * M_PI * rcut * rcut);
   else
     cw = 27.0 / (120.0 * M_PI * rcut * rcut * rcut);
   c_gradw = -15.0 *cw / rcut;
